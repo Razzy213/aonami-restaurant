@@ -25,7 +25,7 @@ A scroll-driven `WagasaBackdrop` renders two lotus umbrellas pinned to the left 
 
 ```
 ├── public/img/
-│   ├── aonami-logo.svg          # Original AONAMI circular wave-and-sun SVG crest
+│   ├── aonami-logo.webp         # Original AONAMI circular wave-and-sun crest
 │   ├── wagasa.webp              # Lotus umbrella backdrop asset
 │   ├── waves/                   # Seamless Ukiyo-e blue wave & flame transition tiles
 │   └── *.png                    # Dish, hero, and review photography

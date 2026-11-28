@@ -39,7 +39,7 @@ export function SiteFooter() {
         <div>
           <div className="flex items-center gap-3.5">
             <img
-              src="/img/aonami-logo.svg"
+              src="/img/aonami-logo.webp"
               alt=""
               aria-hidden="true"
               className="size-12 shrink-0 rounded-full bg-white p-0.5"

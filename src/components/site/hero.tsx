@@ -51,7 +51,7 @@ export function Hero() {
           <div className="relative z-10 -mt-20 mb-5 flex flex-col items-center sm:-mt-24">
             <div className="flex size-32 items-center justify-center rounded-full bg-white p-2 shadow-[0_20px_50px_-18px_rgba(11,18,32,0.38)] ring-1 ring-ink/10 sm:size-36 md:size-40">
               <img
-                src="/img/aonami-logo.svg"
+                src="/img/aonami-logo.webp"
                 alt={`${restaurant.fullName} Logo`}
                 className="h-full w-full object-contain"
                 fetchPriority="high"

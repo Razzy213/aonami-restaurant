@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/img/aonami-logo.svg" alt="AONAMI Logo" width="112" height="112" />
+  <img src="public/img/aonami-logo.webp" alt="AONAMI Logo" width="120" height="120" />
   <h1>AONAMI — Sushi, Asia Kitchen &amp; Flame-Grilled Bistro</h1>
   <p>
     <strong>An editorial dual-cuisine restaurant showcase built with React 19, TanStack Start &amp; Tailwind CSS 4.</strong>
@@ -31,7 +31,7 @@
 
 ## Design & Feature Highlights
 
-- **Original Vector Brand Identity (`AONAMI` · 青波 "Blue Wave")** — Custom circular Japanese vermilion crest emblem (`public/img/aonami-logo.svg`) bridging the cinema-ready hero banner into the clean white editorial opening, paired with matching browser favicon and footer lockup.
+- **Original Brand Identity (`AONAMI` · 青波 "Blue Wave")** — Custom circular Japanese vermilion crest emblem (`public/img/aonami-logo.webp`) bridging the cinema-ready hero banner into the clean white editorial opening, paired with matching browser favicon and footer lockup.
 - **Scroll-Driven Wagasa Backdrop** — Two fixed Japanese lotus umbrellas (`WagasaBackdrop`) framed along the left and right edges of the viewport that smoothly counter-rotate as you scroll up and down (`--wagasa-spin`), subtly peeking through translucent sections.
 - **Crisp Japanese Ukiyo-e Wave & Flame Section Transitions** — Seamless horizontally tiled woodblock-style borders with sharp ink outlines and zero bottom blur:
   - **Sky-blue & indigo ocean waves** separating light sections from the deep navy **Sushi & Asia Kitchen** and **Footer**.
@@ -96,7 +96,7 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser.
 ```text
 ├── docs/                        # README showcase screenshots & pattern docs
 ├── public/img/
-│   ├── aonami-logo.svg          # Original AONAMI circular wave-and-sun emblem
+│   ├── aonami-logo.webp         # Original AONAMI circular wave-and-sun emblem
 │   ├── wagasa.webp              # Side lotus umbrella backdrop asset
 │   ├── waves/                   # Seamless Ukiyo-e blue wave & flame transition WebPs
 │   └── *.png                    # Dish, hero & review photography

@@ -19,8 +19,8 @@ export const Route = createRootRoute({
     links: [
       {
         rel: 'icon',
-        type: 'image/svg+xml',
-        href: '/img/aonami-logo.svg',
+        type: 'image/webp',
+        href: '/img/aonami-logo.webp',
       },
       {
         rel: 'preconnect',
