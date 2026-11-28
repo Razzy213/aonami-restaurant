@@ -1,0 +1,14 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+*.log
+.env
+.env.*
+.netlify
+.tanstack
+fonts/
+public/fonts/panchang/
+public/fonts/bevellier/
