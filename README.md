@@ -21,20 +21,26 @@
 
 ## Preview
 
-### 1. Editorial Hero, Original Wave Crest & Scroll-Rotating Wagasa Backdrop
-![AONAMI Editorial Hero Showcase](docs/preview-hero.png)
+### 1. Editorial Hero, Original Wave Crest & Ukiyo-e Wave Transition
+![AONAMI Editorial Hero Showcase](docs/preview-01-hero.jpg)
 
-### 2. Sushi & Asia Kitchen (Deep Navy, Panchang Type & Ukiyo-e Blue Waves)
-![AONAMI Sushi & Asia Kitchen Showcase](docs/preview-sushi.png)
+### 2. Sushi & Asia Kitchen (Deep Navy, Panchang Type & Blue Wave Borders)
+![AONAMI Sushi & Asia Kitchen Showcase](docs/preview-02-sushi.jpg)
 
-### 3. Flame-Grilled Bistro & Grill (Fiery Crimson, Bold Bevellier Type & Flame Transitions)
-![AONAMI Bistro & Grill Flame Showcase](docs/preview-bistro.png)
+### 3. Dual-Kitchen Interlude ("Zwei Küchen. Ein Ort.") & Wave-to-Flame Contrast
+![AONAMI Kitchen Interlude Showcase](docs/preview-03-interlude.jpg)
 
-### 4. Online Ordering Integration (Lieferando & Wolt Demo Cards)
-![AONAMI Delivery Partners Showcase](docs/preview-delivery.png)
+### 4. Flame-Grilled Bistro & Grill (Fiery Crimson, Bold Bevellier Type & Flame Waves)
+![AONAMI Bistro & Grill Flame Showcase](docs/preview-04-bistro.jpg)
 
-### 5. Two-Click GDPR Google Maps, Wave Divider & Footer
-![AONAMI Location & Footer Showcase](docs/preview-location-footer.png)
+### 5. Expandable Guest Reviews with Metallic Gold 5-Star Badges
+![AONAMI Guest Reviews Showcase](docs/preview-05-reviews.jpg)
+
+### 6. Online Ordering Integration (Lieferando & Wolt Demo Cards)
+![AONAMI Delivery Partners Showcase](docs/preview-06-delivery.jpg)
+
+### 7. Opening Hours, Interactive Google Maps & Wave Divider
+![AONAMI Location & Map Showcase](docs/preview-07-location.jpg)
 
 ---
 
